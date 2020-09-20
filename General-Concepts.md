@@ -11,6 +11,7 @@ All extended functions:
 | Built-in | Extended |
 | :-- | :-- |
 | `place_meeting(x, y, obj)` | `place_meeting_ext(x, y, objs, [suchthat])` |
+| `instance_nearest(x, y, obj)` | `instance_nearest_ext(x, y, objs, [suchthat])` |
 | `instance_position(x, y, obj)` | `instance_position_ext(x, y, objs, [suchthat])` |
 | `collision_line(x1, y1, x2, y2, obj, prec, notme)` | `collision_line_ext(x1, y1, x2, y2, objs, prec, notme, [suchthat])` |
 | `collision_point_list(x, y, obj, prec, notme, list, ordered)` | `collision_point_list_ext(x, y, objs, prec, notme, list, ordered, [suchthat])` |
