@@ -20,7 +20,7 @@ All extended functions:
 
 In addition to object IDs, instance IDs and special values (`self`, `other`, `all`, `noone`), the extended functions can also accept an array of these kinds of values in its `obj` argument. The collision check will then accept all of them as valid collision targets and act accordingly.
 
-```
+```gml
 if (place_meeting_ext(x, y+1, [objGround, objTurtle])) {
     grounded = true;
 }
@@ -40,7 +40,7 @@ A filtering script/method should take up to 3 arguments, in this order:
 
 ### Example 1 (Anonymous Method without Behavioural Parameter)
 
-```
+```gml
 // Die if colliding with a unit on the other team
 if (place_meeting_ext(x, y, objUnit, function(its, my) { return its.team != my.team; })) {
     instance_destroy();
@@ -49,7 +49,7 @@ if (place_meeting_ext(x, y, objUnit, function(its, my) { return its.team != my.t
 
 ### Example 2 (Script with Behavioural Parameter)
 
-```
+```gml
 ///@func isColour(it, me, col)
 ///@param it
 ///@param me (unused)
@@ -57,10 +57,9 @@ if (place_meeting_ext(x, y, objUnit, function(its, my) { return its.team != my.t
 function isColour(it, me, col) {
     return it.colour == col;
 }
-
 ```
 
-```
+```gml
 // Die if colliding with a purple unit
 if (place_meeting_ext(x, y, objUnit, [isColour, c_purple])) {
     instance_destroy();
